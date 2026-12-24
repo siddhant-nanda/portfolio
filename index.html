@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Siddhant Nanda: Software Engineer</title>
+  <meta name="description" content="Siddhant Nanda, Software Development Engineer at Amazon in London. Multi-region backend systems, launch engineering, AWS developer tools and AI agent tooling." />
+  <meta property="og:title" content="Siddhant Nanda: Software Engineer" />
+  <meta property="og:description" content="SDE at Amazon, London. Multi-region backends, launch engineering, AI agents." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://siddhant-nanda.github.io/" />
+  <meta property="og:image" content="https://siddhant-nanda.github.io/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Siddhant Nanda: Software Engineer" />
+  <meta name="twitter:image" content="https://siddhant-nanda.github.io/assets/og-image.png" />
+  <meta name="author" content="Siddhant Nanda" />
+  <link rel="canonical" href="https://siddhant-nanda.github.io/" />
+  <meta name="theme-color" content="#0a0f1c" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      var saved = localStorage.getItem("theme");
+      var dark = saved ? saved === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.dataset.theme = dark ? "dark" : "light";
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top"><span class="mono">~/</span>siddhant</a>
+      <nav aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle dark mode">
+          <span class="sun" aria-hidden="true">☀</span><span class="moon" aria-hidden="true">☾</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section id="top" class="hero">
+      <div class="grid-bg" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-text">
+          <p class="badge"><span class="dot"></span>London, UK</p>
+          <h1>Siddhant Nanda</h1>
+          <p class="role-line">Software Development Engineer <span class="at">@ Amazon</span></p>
+          <p class="lead">
+            I design multi-region backend systems and take them safely to production across teams,
+            from <strong>Alexa+</strong> international launches to <strong>AWS developer tools</strong>
+            and <strong>finance systems</strong> that handle highly confidential data.
+          </p>
+          <div class="cta">
+            <a class="btn primary" href="assets/Siddhant_Nanda_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+            <a class="btn" href="https://www.linkedin.com/in/siddhant-nanda/" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn" href="https://github.com/siddhant-nanda" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+
+        <div class="terminal" aria-label="Summary in a terminal">
+          <div class="term-bar"><span></span><span></span><span></span><em>zsh</em></div>
+          <pre><code><span class="p">$</span> whoami
+siddhant-nanda · SDE @ Amazon, London
+
+<span class="p">$</span> cat focus.txt
+<span class="c">→</span> multi-region backends &amp; data residency
+<span class="c">→</span> launch engineering &amp; operational readiness
+<span class="c">→</span> security: KMS, mTLS, OAuth 2.0
+<span class="c">→</span> AI agents &amp; MCP tooling
+
+<span class="p">$</span> ls experience/
+alexa-plus/  aws-app-studio/
+seller-finance/  turtlemint/<span class="cursor">▍</span></code></pre>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <ul class="stats" aria-label="Highlights">
+          <li><span class="num">5+ yrs</span><span>at Amazon, across 3 orgs</span></li>
+          <li><span class="num">10</span><span>countries: Alexa+ production rollouts run</span></li>
+          <li><span class="num">~100</span><span>engineer-weeks of migration avoided by design</span></li>
+          <li><span class="num">16</span><span>engineers supported as primary reviewer</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Selected work -->
+    <section id="work" class="wrap section">
+      <p class="kicker mono">01 / selected work</p>
+      <h2>Problems I've solved</h2>
+      <div class="cards">
+        <article class="card reveal">
+          <p class="card-tag">Alexa+ · distributed systems</p>
+          <h3>Cross-region entitlement routing</h3>
+          <dl>
+            <dt>Problem</dt><dd>Customers in new markets were served by a region that didn't hold their entitlement, which blocked the MENA launch.</dd>
+            <dt>Approach</dt><dd>Routing by country of residence, with a kill switch, per-country gates and no fallback that could split customer state.</dd>
+            <dt>Outcome</dt><dd>Unblocked the launch. Because the design is config-driven, later countries needed no code changes.</dd>
+          </dl>
+          <ul class="chips"><li>Java</li><li>Multi-region</li><li>Feature gates</li></ul>
+        </article>
+
+        <article class="card reveal">
+          <p class="card-tag">Alexa+ · launch engineering</p>
+          <h3>10-country production rollouts</h3>
+          <dl>
+            <dt>Problem</dt><dd>Each country launch meant risky, highest-criticality changes across shared services.</dd>
+            <dt>Approach</dt><dd>Staged dial-ups with bake-time monitoring, explicit rollback criteria and an operational readiness review.</dd>
+            <dt>Outcome</dt><dd>10 rollouts, all successful. Two of the plans became the org's launch templates.</dd>
+          </dl>
+          <ul class="chips"><li>ORR</li><li>Canaries</li><li>Observability</li></ul>
+        </article>
+
+        <article class="card reveal">
+          <p class="card-tag">Finance · security</p>
+          <h3>Encrypting confidential bank data</h3>
+          <dl>
+            <dt>Problem</dt><dd>Vendor bank-detail self-service was switched off because the data is highly confidential.</dd>
+            <dt>Approach</dt><dd>Field-level encryption with AWS KMS across 5 components owned by 2 orgs, chosen after evaluating tokenization.</dd>
+            <dt>Outcome</dt><dd>Self-service re-enabled, with an owned security review: threat model, pen test and incident response.</dd>
+          </dl>
+          <ul class="chips"><li>AWS KMS</li><li>mTLS</li><li>Threat modelling</li></ul>
+        </article>
+
+        <article class="card reveal">
+          <p class="card-tag">Developer experience · AI</p>
+          <h3>Mechanisms over manual work</h3>
+          <dl>
+            <dt>Problem</dt><dd>Test-data setup and release checks depended on on-call engineers and manual approvals.</dd>
+            <dt>Approach</dt><dd>A least-privilege, self-service test stack; end-to-end tests as blocking release gates; AI agents for launch operations.</dd>
+            <dt>Outcome</dt><dd>Replaced a 7–8-approval process, gated 5 pipeline stages across 2 Regions, and added agent checks across 6 locales.</dd>
+          </dl>
+          <ul class="chips"><li>AWS CDK</li><li>Cypress</li><li>MCP</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="wrap section">
+      <p class="kicker mono">02 / experience</p>
+      <h2>Where I've worked</h2>
+
+      <div class="timeline">
+        <article class="role reveal">
+          <div class="role-head">
+            <h3>Alexa International (Alexa+) <span class="co">· Amazon</span></h3>
+            <p class="meta">SDE II · London · Sep 2025 – Present</p>
+          </div>
+          <ul>
+            <li>Owner of the cross-region opt-in, entitlement and data-residency paths, shipping in services owned by 10 partner teams.</li>
+            <li>Ran a data-region switch readiness review: ~2% added peak load, so no load test was needed. Its dashboards, tests and canary were reused for later launches.</li>
+            <li>Unblocked in-app opt-in on Android and iOS for countries without their own Amazon marketplace.</li>
+          </ul>
+        </article>
+
+        <article class="role reveal">
+          <div class="role-head">
+            <h3>AWS App Studio &amp; Amazon Quick Suite connectors <span class="co">· AWS</span></h3>
+            <p class="meta">SDE II · Bengaluru · Dec 2024 – Sep 2025</p>
+          </div>
+          <ul>
+            <li>Shipped per-environment (test vs. production) data connectors, a top customer request: 4 connector types in ~8 weeks.</li>
+            <li>Wrote the IPv6 dual-stack design (12 endpoints, 4-option migration decision, threat model); the team implemented the program from it.</li>
+            <li>Owned the managed OAuth 2.0 (3LO) flow for the Confluence connector, and designed GDPR personal-data reporting that meets Atlassian's 7-day cycle.</li>
+          </ul>
+        </article>
+
+        <article class="role reveal">
+          <div class="role-head">
+            <h3>Seller Finance &amp; Tax Compliance <span class="co">· Amazon India</span></h3>
+            <p class="meta">SDE II · Bengaluru · Jul 2023 – Dec 2024</p>
+          </div>
+          <ul>
+            <li>Built the front end of a GST credit-note reconciliation platform that replaced a fully manual process. Wrote ~90% of the early changes; 11 engineers have since extended it.</li>
+            <li>Recommended next-day validation instead of a ~100 engineer-week real-time migration; the team adopted it.</li>
+            <li>Primary code reviewer for the build-out: ~150 reviews for 16 engineers in ~4 months.</li>
+          </ul>
+        </article>
+
+        <article class="role reveal">
+          <div class="role-head">
+            <h3>Seller Finance Platform <span class="co">· Amazon India</span></h3>
+            <p class="meta">SDE I · Bengaluru · Sep 2021 – Jun 2023</p>
+          </div>
+          <ul>
+            <li>Led a 3-engineer workstream that restored self-service dispute filing for sellers' vendors after ~16 months of manual handling.</li>
+            <li>Designed a routing layer serving two isolated finance backends with zero impact on existing vendors; 2 later launches reused it.</li>
+            <li>Cut alarm-driven tickets by ~two-thirds and doubled the data platform's seller footprint.</li>
+          </ul>
+        </article>
+
+        <article class="role reveal">
+          <div class="role-head">
+            <h3>Turtlemint</h3>
+            <p class="meta">Software Engineer · Aug 2020 – Sep 2021 (Intern from Jan 2020)</p>
+          </div>
+          <ul>
+            <li>Built a product that captures customer consent in real time during insurance purchases, and config-driven services for SaaS clients that cut development time by ~50%.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="wrap section">
+      <p class="kicker mono">03 / skills</p>
+      <h2>Toolbox</h2>
+      <div class="skill-groups reveal">
+        <div><h3>Languages</h3><ul class="chips"><li>Java</li><li>TypeScript</li><li>Python</li><li>SQL</li><li>C++</li></ul></div>
+        <div><h3>AWS</h3><ul class="chips"><li>Lambda</li><li>API Gateway</li><li>AppSync / GraphQL</li><li>DynamoDB</li><li>RDS / Aurora</li><li>S3</li><li>SQS</li><li>SNS</li><li>EventBridge</li><li>Step Functions</li><li>KMS</li><li>CloudFront</li><li>CloudWatch</li><li>ECS</li><li>CDK</li></ul></div>
+        <div><h3>Practices</h3><ul class="chips"><li>Multi-region systems</li><li>Data residency</li><li>OAuth 2.0 / mTLS</li><li>CI/CD &amp; release gating</li><li>Operational readiness</li><li>AI agents &amp; MCP</li></ul></div>
+        <div><h3>Frameworks</h3><ul class="chips"><li>React</li><li>Spring Boot</li><li>Django</li><li>Cypress</li><li>PostgreSQL</li><li>MongoDB</li></ul></div>
+      </div>
+    </section>
+
+    <!-- Education & recognition -->
+    <section class="wrap section two-col">
+      <div class="reveal">
+        <p class="kicker mono">04 / education</p>
+        <h2>Education</h2>
+        <p><strong>International Institute of Information Technology, Bhubaneswar</strong></p>
+        <p class="muted">2016 – 2020 · CGPA 8.66/10</p>
+      </div>
+      <div class="reveal">
+        <p class="kicker mono">05 / recognition</p>
+        <h2>Recognition</h2>
+        <ul class="plain">
+          <li>Alexa+ international launch awards across 10 countries (2026)</li>
+          <li>Above &amp; Beyond Award, Amazon (2021)</li>
+          <li>Launch-team award for Amazon India's seller program</li>
+          <li>Amazon internal hackathons (2021, 2026)</li>
+          <li>Certified SDE interviewer</li>
+          <li>Facebook Udacity Scholarship (2019)</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="wrap section">
+      <div class="contact-band reveal">
+        <div>
+          <h2>Let's talk</h2>
+          <p>Happy to talk distributed systems, launches or AI tooling.</p>
+        </div>
+        <a class="btn primary big" href="mailto:siddhantnanda03@gmail.com">siddhantnanda03@gmail.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p>© <span id="year">2026</span> Siddhant Nanda</p>
+    <p class="mono">Built by hand: HTML, CSS and a little JS.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
