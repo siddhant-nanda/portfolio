@@ -1,6 +1,6 @@
 # Siddhant Nanda — Portfolio
 
-Personal site: https://siddhant-nanda.github.io
+Personal site: https://siddhant-nanda.github.io/portfolio/
 
 A single static page with no build step and no dependencies: `index.html`, `styles.css`, `script.js` and `assets/`.
 
