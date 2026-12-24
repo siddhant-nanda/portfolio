@@ -1,0 +1,11 @@
+{
+  "name": "Siddhant Nanda: Software Engineer",
+  "short_name": "Siddhant",
+  "icons": [
+    { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "assets/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ],
+  "theme_color": "#0a0f1c",
+  "background_color": "#0a0f1c",
+  "display": "standalone"
+}
